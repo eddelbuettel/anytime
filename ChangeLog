@@ -1,3 +1,8 @@
+2026-12-23  Dirk Eddelbuettel  <edd@debian.org>
+
+	* src/RcppExports.cpp (R_init_anytime): Add 'R_forceSymbols(dll,
+	TRUE);' which R-devel now checks for
+
 2026-07-27  Dirk Eddelbuettel  <edd@debian.org>
 
 	* docs/: Redone using 'altdoc' with 'material for mkdocs'
