@@ -3,6 +3,9 @@
 	* src/RcppExports.cpp (R_init_anytime): Add 'R_forceSymbols(dll,
 	TRUE);' which R-devel now checks for
 
+	* .github/workflows/ci.yaml (jobs): Set environment variable for
+	CODECOV_TOKEN (also added to GitHub configuration)
+
 2026-07-27  Dirk Eddelbuettel  <edd@debian.org>
 
 	* docs/: Redone using 'altdoc' with 'material for mkdocs'

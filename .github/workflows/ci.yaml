@@ -6,10 +6,6 @@ on:
   push:
   pull_request:
 
-# not needed with 'install_all' below
-#env:
-#  _R_CHECK_FORCE_SUGGESTS_: "false"
-
 jobs:
   ci:
     strategy:
@@ -35,3 +31,5 @@ jobs:
       - name: Coverage
         if: ${{ matrix.os == 'ubuntu-latest' }}
         run: ./run.sh coverage
+        env:
+          CODECOV_TOKEN: ${{ secrets.CODECOV_TOKEN }}
