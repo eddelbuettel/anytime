@@ -17,8 +17,6 @@ jobs:
     runs-on: ${{ matrix.os }}
 
     steps:
-      - uses: actions/checkout@v7
-
       - name: Setup
         uses: eddelbuettel/github-actions/r-ci@master
 

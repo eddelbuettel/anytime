@@ -1,3 +1,8 @@
+2026-12-24  Dirk Eddelbuettel  <edd@debian.org>
+
+	* .github/workflows/ci.yaml (jobs): Remove checkout action as r-ci
+	now includes it
+
 2026-12-23  Dirk Eddelbuettel  <edd@debian.org>
 
 	* src/RcppExports.cpp (R_init_anytime): Add 'R_forceSymbols(dll,
